@@ -1,0 +1,148 @@
+html,body{
+    height: 100%;
+    width: 100%;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Gilroy";
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-image: url(https://images.unsplash.com/photo-1617179501078-7f59dfc94577?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+}
+#unav{
+    height: 15%;
+    width: 100%;
+    display: flex;
+    position: relative;
+    font-weight: 800;
+    font-size: 28px;
+}
+#ulink{
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%,-50%);
+    display: flex;
+    gap: 20px;
+}
+#unav a{
+    position: relative;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+#licon{
+    top: 50%;
+    left: 5%;
+    position: absolute;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translate(-50%,-50%);
+    border: 3px solid white;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+}
+#active::before{
+    content: "";
+    width: 40%;
+    height: 2px;
+    position: absolute;
+    background-color: rgb(255, 255, 255);
+    left: 50%;
+    top: -5px;
+    transform: translate(-50%,0%);
+}
+#ricon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 50%;
+    right: 5%;
+    position: absolute;
+    transform: translate(-50%,-50%);
+    background-color: rgb(255, 255, 255);
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+}
+#card{
+    width: 50%;
+    height: 50%;
+
+    margin-left: 50px;
+    color: white;
+}
+#card h4{
+    letter-spacing: 2px;
+    font-size: 40px;
+}
+#card h1{
+    font-size: 100px;
+    letter-spacing: 2px;
+}
+#lc{
+    width: 100%;
+    display: flex;
+}
+#llc{
+    width: 30%;
+    height: 2px;
+    background-color: white;
+    margin-top: 7px;
+    margin-right: 10px;
+
+}
+#lrc{
+    font-size: 17px;
+}
+#lnav{
+    width: 70%;
+    height: 20%;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    bottom: 0;
+}
+#lnav{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 50px;
+}
+.ltext{
+    color: black
+}
+.ltext h5{
+    line-height: 2;
+    font-size: 20px;
+    opacity: .8;
+}
+.ltext h6{
+    font-size: 15px;
+    opacity: .6;
+}
+#lcicon i{
+    right: -10%;
+    position: absolute;
+}
+#cube{
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    background-color: rgb(0, 0, 0);
+    width: 50px;
+    height: 50px;
+    font-size: 45px;
+    color: #ffffff;
+    border: 2px solid rgba(0, 195, 255, 0.623);
+    display: flex;
+    justify-self: center;
+    align-items: center;
+}
